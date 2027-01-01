@@ -18,9 +18,10 @@ Lunaris 16.2's manifest uses LineageOS 23.2 for much of its base. Its vendor tre
 1. Confirm the actual target device model/region, current firmware and rollback state; never guess and never flash unknown firmware.
 2. Choose a coherent device/common/kernel/vendor revision set compatible with Lunaris 16.2. If the maintainer's matching trees become available, review them alongside this public reference rather than blending branches.
 3. Obtain an authorized matching source for proprietary blobs and generate the vendor makefiles using upstream extraction tooling. Do not commit vendor blobs here until the redistribution rights are understood. Review GMS redistribution separately.
-4. Check full source resolution, missing modules and product configuration on a suitable Linux build host. First resolve upstream per-project SHAs using `repo manifest -r`, then lock the snapshot.
-5. Define a separate Flux product and inherit the verified Flux app imports. Preserve upstream stock providers and security policies until runtime tests pass.
-6. Build an internal signed test image; audit AVB/signing, partitions, firmware and OTA. Test startup, storage/encryption, telephony, emergency calls, cameras, connectivity, fingerprint and update behavior. Only then consider publishing.
+4. Before starting a full build, verify the generated vendor makefiles `vendor/oneplus/waffle/BoardConfigVendor.mk`, `vendor/oneplus/waffle/waffle-vendor.mk`, `vendor/oneplus/sm8650-common/BoardConfigVendor.mk` and `vendor/oneplus/sm8650-common/sm8650-common-vendor.mk` exist and come from the matched input. Do not create empty placeholder vendor files.
+5. Check full source resolution, missing modules and product configuration on a suitable Linux build host. First resolve upstream per-project SHAs using `repo manifest -r`, then lock the snapshot. With Flux imports disabled, select the verified upstream product and release configuration and run `m nothing` to validate the build structure before spending time compiling. This does not prove runtime compatibility.
+6. Define a separate Flux product and inherit the verified Flux app imports. Preserve upstream stock providers and security policies until runtime tests pass.
+7. Build an internal signed test image; audit AVB/signing, partitions, firmware and OTA. Test startup, storage/encryption, telephony, emergency calls, cameras, connectivity, fingerprint and update behavior. Only then consider publishing.
 
 ## Build host
 
