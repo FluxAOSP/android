@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- FluxAOSP deltas only. Device repositories will be added after validation. -->
+  <remote name="flux" fetch="https://github.com/" revision="refs/heads/main" />
+  <project path="vendor/flux" name="FluxAOSP/vendor_flux" remote="flux" />
+</manifest>

@@ -38,14 +38,14 @@ The initial integration is planned around the existing signed standalone apps. I
 
 ## Development
 
-**Status: pre-alpha source preparation.** There is no flashable ROM yet.
+**Status: pre-alpha source preparation.** The initial manifest is ready for source checkout validation; there is no flashable ROM yet.
 
 | Milestone | State |
 |---|---|
-| Project identity and repositories | In progress |
-| Lunaris-compatible source manifest | Planned |
+| Project identity and repositories | Complete |
+| Lunaris-compatible source manifest | Initial manifest validated |
 | Waffle device, kernel and vendor configuration | Pending |
-| Flux preinstalled apps and default roles | Planned |
+| Flux preinstalled apps and default roles | APK audit underway |
 | Device smoke testing, secure signing and OTA | Planned |
 
 The build will use upstream-compatible revisions, with Flux changes maintained in separate repositories. The primary device target is the OnePlus 12 (waffle). The initial baseline is Lunaris Android 16 QPR2, subject to validation against the device trees.
@@ -67,3 +67,17 @@ FluxAOSP is an independent project. It is not an official Lunaris release.
 Upstream source licenses and notices remain applicable to their respective components. Attribution for device-specific work will be added once the device source is selected.
 
 <p align="center"><img src="branding/logo.svg" width="48" alt="FluxAOSP logo"><br><sub>Built around the Flux experience.</sub></p>
+
+## Source initialization
+
+The manifest is based on [Lunaris 16.2 at commit 17f1ba1](https://github.com/Lunaris-AOSP/android/commit/17f1ba1e95c95afab6a2b2482b3f917b9ecc2c91). The original upstream project definitions and revisions are preserved, with an explicit GitHub remote and a separate `snippets/flux.xml` for the Flux additions. The manifest set passes XML parsing and a unique checkout-path check. It has **not** been fully synced or compiled yet; its branch-based upstream projects must be resolved and pinned from the first coherent verified checkout.
+
+On a suitable x86_64 Linux host with [AOSP prerequisites](https://source.android.com/docs/setup/start/requirements) and sufficient storage:
+
+```sh
+mkdir -p ~/fluxaosp && cd ~/fluxaosp
+repo init -u https://github.com/FluxAOSP/android -b main --git-lfs
+repo sync -c -j4 --fail-fast
+```
+
+This is a generic source baseline. Do not start a waffle build until the correct device, common, kernel, vendor and firmware configuration has been reviewed. ROM output, signed update packages, and OTA infrastructure are not ready.
