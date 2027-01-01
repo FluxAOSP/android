@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Experimental source candidate, NOT included by default.
+     Public LineageOS 23.2 reference trees. No firmware, vendor blobs, product
+     changes or compatibility claim. Review the companion source plan first. -->
+<manifest>
+  <remote name="waffle-reference" fetch="https://github.com/" />
+  <project name="LineageOS/android_device_oneplus_waffle" path="device/oneplus/waffle" remote="waffle-reference" revision="bcaf432d36d97b2d42d131a34477966dd0f33b6d" upstream="refs/heads/lineage-23.2" />
+  <project name="LineageOS/android_device_oneplus_sm8650-common" path="device/oneplus/sm8650-common" remote="waffle-reference" revision="e84caeb25a6fc45a458558a23c1927b1c3c03c8c" upstream="refs/heads/lineage-23.2" />
+  <project name="LineageOS/android_hardware_oplus" path="hardware/oplus" remote="waffle-reference" revision="15bbc9090464b9a6504b592cbf7ba99fd88a92ba" upstream="refs/heads/lineage-23.2" />
+  <project name="LineageOS/android_kernel_oneplus_sm8650" path="kernel/oneplus/sm8650" remote="waffle-reference" revision="311084c0cf6df5ff8f391532aae1f1b076ac2245" upstream="refs/heads/lineage-23.2" />
+  <project name="LineageOS/android_kernel_oneplus_sm8650-devicetrees" path="kernel/oneplus/sm8650-devicetrees" remote="waffle-reference" revision="ac4deaf4f4e02fd17360be0acd6d5aa834736b5c" upstream="refs/heads/lineage-23.2" />
+  <project name="LineageOS/android_kernel_oneplus_sm8650-modules" path="kernel/oneplus/sm8650-modules" remote="waffle-reference" revision="ddaac3ea905c2bb9bea7452779d9f4653b78d4b6" upstream="refs/heads/lineage-23.2" />
+</manifest>
