@@ -91,7 +91,7 @@ The ROM is intended to remain a maintainable derivative. Upstream projects are r
 |---|---|
 | Organization, logo and documentation | Complete |
 | Initial Lunaris-compatible source manifest | XML and unique project paths validated |
-| Flux APK import preparation | Initial audit: 9 of 12 passed; three require investigation |
+| Flux APK import preparation | 11 of 12 passed; Gallery requires native packaging adjustment |
 | Complete waffle device/common/kernel/vendor configuration | Pending |
 | First bootable build | Pending |
 | Hardware, battery, cameras, audio, calls and encryption tests | Pending |
