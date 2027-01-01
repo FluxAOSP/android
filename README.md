@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android-16%20QPR2-3154B7?style=flat-square&logo=android&logoColor=white" alt="Android 16 QPR2">
-  <img src="https://img.shields.io/badge/Base-Lunaris%20AOSP-647FBC?style=flat-square" alt="Lunaris AOSP base">
-  <img src="https://img.shields.io/badge/Target-OnePlus%2012%20%7C%20waffle-3154B7?style=flat-square" alt="OnePlus 12">
-  <img src="https://img.shields.io/badge/Status-In%20development-8B7652?style=flat-square" alt="In development">
+  <img src="https://img.shields.io/badge/Android-16%20QPR2-A54438?style=flat-square&logo=android&logoColor=white" alt="Android 16 QPR2">
+  <img src="https://img.shields.io/badge/Base-Lunaris%20AOSP-C56B59?style=flat-square" alt="Lunaris AOSP base">
+  <img src="https://img.shields.io/badge/Target-OnePlus%2012%20%7C%20waffle-A54438?style=flat-square" alt="OnePlus 12">
+  <img src="https://img.shields.io/badge/Status-In%20development-B87665?style=flat-square" alt="In development">
 </p>
 
 <p align="center">
