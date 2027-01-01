@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="338" viewBox="0 0 1120 338">
+<title>FluxAOSP design pillars</title>
+<rect width="1120" height="338" rx="44" fill="#30211F"/>
+<g font-family="Arial,sans-serif">
+<text x="32" y="47" font-size="28" font-weight="700" fill="#FFE5D3">The Flux experience</text>
+<text x="32" y="74" font-size="16" fill="#E4B9AA">Design principles for a cohesive Android ecosystem</text>
+<path d="M27 111Q27 94 44 94H366Q377 94 377 105V298Q377 311 364 311H59Q27 311 27 279Z" fill="#F3C1AE"/>
+<rect x="384" y="94" width="351" height="217" rx="13" fill="#654038"/>
+<path d="M742 106Q742 94 754 94H1061Q1093 94 1093 126V279Q1093 311 1061 311H755Q742 311 742 298Z" fill="#E7D8BB"/>
+<path d="M96 119Q116 106 136 122L153 123Q174 129 171 151L182 168Q184 188 163 198L148 215Q127 221 113 205L92 201Q75 190 81 168L74 149Q75 128 96 119Z" fill="#A54438" transform="translate(-20 -1) scale(.84)"/>
+<path d="M435 119h49a25 25 0 0 1 25 25v50h-50a25 25 0 0 1-25-25Z" fill="#F0A38B"/><rect x="503" y="142" width="30" height="52" rx="15" fill="#FFD9C6"/>
+<rect x="765" y="120" width="72" height="72" rx="28" fill="#A5694F" transform="rotate(12 801 156)"/><rect x="796" y="132" width="44" height="44" rx="22" fill="#F8E1BB"/>
+<g font-weight="700" font-size="28"><text x="50" y="222" fill="#4B241E">Expressive</text><text x="409" y="227" fill="#FFE5D3">Connected</text><text x="767" y="227" fill="#4D3D29">Familiar</text></g>
+<g font-size="18"><text x="50" y="253" fill="#6C332C">Dynamic colors and playful</text><text x="50" y="278" fill="#6C332C">Material shapes.</text><text x="409" y="258" fill="#F0C7B9">One consistent ecosystem</text><text x="409" y="282" fill="#F0C7B9">of Flux applications.</text><text x="767" y="258" fill="#6B5237">Lunaris's foundation with</text><text x="767" y="282" fill="#6B5237">deliberate additions.</text></g>
+</g></svg>

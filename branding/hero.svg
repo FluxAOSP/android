@@ -1,13 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="324" viewBox="0 0 1120 324">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="380" viewBox="0 0 1120 380">
 <title>FluxAOSP — Familiar Android. A Flux touch.</title>
-<rect width="1120" height="324" rx="38" fill="#30211F"/>
-<path d="M840 0h242q38 0 38 38v248q0 38-38 38H1000l-160-160Z" fill="#53352F"/>
-<path d="M1020 0h62q38 0 38 38v248q0 38-38 38h-56L885 183Z" fill="#75483E"/>
-<circle cx="155" cy="162" r="105" fill="#FFE5D3"/>
-<g transform="translate(50 57) scale(.41015625)"><g transform="translate(0 10)"><path d="M126 337V210c0-53 43-96 96-96h145c17 0 26 19 16 32l-28 36c-7 9-17 14-28 14H223c-8 0-15 7-15 15v126c0 23-18 41-41 41s-41-18-41-41Z" fill="#A54438"/><path d="M208 229h112c17 0 26 19 16 32l-28 36c-7 9-17 14-28 14h-72v-82Z" fill="#EA9279"/><path d="M208 229v82h-41c-23 0-41-18-41-41v-41h82Z" fill="#CF6958"/></g></g>
-<g font-family="Arial, sans-serif">
-<text x="290" y="142" font-weight="700" font-size="78" letter-spacing="-3" fill="#FFE5D3">FluxAOSP</text>
-<text x="294" y="189" font-size="28" fill="#EBC6B8">Familiar Android. A Flux touch.</text>
-<rect x="294" y="215" width="215" height="41" rx="20.5" fill="#ECAC97"/>
-<text x="401.5" y="242" text-anchor="middle" font-size="17" font-weight="700" fill="#4B2521">IN DEVELOPMENT</text>
+<rect width="1120" height="380" rx="46" fill="#30211F"/>
+<defs><clipPath id="edge"><rect width="1120" height="380" rx="46"/></clipPath></defs>
+<g clip-path="url(#edge)">
+<path d="M870 -20 Q960 -20 960 74 L960 196 Q960 232 996 232 H1150 V380 H890 Q814 380 814 304 V70 Q814 -20 870 -20Z" fill="#52332C"/>
+<rect x="957" y="-38" width="136" height="252" rx="68" transform="rotate(33 1025 88)" fill="#B96856"/>
+<path d="M1015 193C1042 156 1100 156 1123 201C1174 195 1202 257 1166 292C1184 343 1126 385 1084 354C1043 391 984 359 990 312C946 282 960 221 1015 193Z" fill="#F0A38B"/>
+<rect x="772" y="255" width="127" height="127" rx="38" transform="rotate(-15 835.5 318.5)" fill="#E8C2AA"/>
+</g>
+<circle cx="155" cy="174" r="106" fill="#FFE5D3"/>
+<g transform="translate(49 68) scale(.4140625)"><g transform="translate(0 10)"><path d="M126 337V210c0-53 43-96 96-96h145c17 0 26 19 16 32l-28 36c-7 9-17 14-28 14H223c-8 0-15 7-15 15v126c0 23-18 41-41 41s-41-18-41-41Z" fill="#A54438"/><path d="M208 229h112c17 0 26 19 16 32l-28 36c-7 9-17 14-28 14h-72v-82Z" fill="#EA9279"/><path d="M208 229v82h-41c-23 0-41-18-41-41v-41h82Z" fill="#CF6958"/></g></g>
+<g font-family="Arial,sans-serif">
+<text x="289" y="154" font-size="78" letter-spacing="-3" font-weight="700" fill="#FFE5D3">FluxAOSP</text>
+<text x="292" y="198" font-size="29" fill="#EBC6B8">Familiar Android. A Flux touch.</text>
+<rect x="292" y="231" width="212" height="44" rx="22" fill="#F0A38B"/>
+<text x="398" y="259" text-anchor="middle" font-size="17" font-weight="700" fill="#4C241D">IN DEVELOPMENT</text>
+<rect x="515" y="231" width="217" height="44" rx="22" fill="#594039"/>
+<text x="623.5" y="259" text-anchor="middle" font-size="17" font-weight="700" fill="#FFE5D3">ANDROID 16 QPR2</text>
+<text x="292" y="318" font-size="17" fill="#D6A99B">Lunaris foundation  ·  OnePlus 12 first</text>
 </g></svg>
