@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Optional OEM camera source, for use only after the waffle baseline and blob/security review.
+       This does not include generated private vendor blobs. Do not combine with another project at vendor/oplus/camera.
+       Refer to docs/waffle-lunaris-source-review.md. -->
+  <project name="aosp-for-giulia/proprietary_vendor_oplus_camera" path="vendor/oplus/camera" revision="c68456961e658999c293d2a9ce0acf659f229471" upstream="refs/heads/waffle" remote="github" />
+</manifest>
