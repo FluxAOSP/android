@@ -92,7 +92,7 @@ The ROM is intended to remain a maintainable derivative. Upstream projects are r
 | Organization, logo and documentation | Complete |
 | Initial Lunaris-compatible source manifest | XML and unique project paths validated |
 | Flux APK import preparation | 11 of 12 passed; Gallery requires native packaging adjustment |
-| Complete waffle device/common/kernel/vendor configuration | [15 source references pinned](docs/waffle-lunaris-source-review.md), including OEM camera; generated camera blobs/signing/patch review pending |
+| Complete waffle device/common/kernel/vendor configuration | [15 source references pinned](docs/waffle-lunaris-source-review.md); 171 private camera inputs extracted and verified, licensing/signing/patch review pending |
 | First bootable build | Pending |
 | Hardware, battery, cameras, audio, calls and encryption tests | Pending |
 | Signed install, upgrade, and OTA validation | Pending |
