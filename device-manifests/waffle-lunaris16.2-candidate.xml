@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Optional research checkpoint derived from aosp-for-giulia/waffle_manifest@f14efdbde9804f89bd7154fc4d611898a1ea77b2.
+       Not automatically included. No build or flash support is claimed.
+       The unavailable private key repository and obsolete camera A16 branch are intentionally omitted.
+       See docs/waffle-lunaris-source-review.md before syncing or running envsetup. -->
+  <remove-project name="LineageOS/android_vendor_qcom_opensource_vibrator" />
+  <project name="aosp-for-giulia/android_device_oneplus_waffle" path="device/oneplus/waffle" revision="ab2165cfbee5f00e9d41ad46b38be51899831420" upstream="refs/heads/lunaris" remote="github" />
+  <project name="aosp-for-giulia/android_device_oneplus_sm8650-common" path="device/oneplus/sm8650-common" revision="a582f4237af9404d4afcbc8a2fb7f0f79126a711" upstream="refs/heads/lunaris" remote="github" />
+  <project name="aosp-for-giulia/proprietary_vendor_oneplus_waffle" path="vendor/oneplus/waffle" revision="0e0f0714a6fbb6b36104c63d7ecbb35557058cca" upstream="refs/heads/16.2" remote="github" />
+  <project name="aosp-for-giulia/proprietary_vendor_oneplus_sm8650-common" path="vendor/oneplus/sm8650-common" revision="04ee4d978111f7c434f08c4c65958a3082a1237e" upstream="refs/heads/16.2" remote="github" />
+  <project name="aosp-for-giulia/android_kernel_oneplus_sm8650" path="kernel/oneplus/sm8650" revision="311084c0cf6df5ff8f391532aae1f1b076ac2245" upstream="refs/heads/lineage-23.2" remote="github" />
+  <project name="aosp-for-giulia/android_kernel_oneplus_sm8650-devicetrees" path="kernel/oneplus/sm8650-devicetrees" revision="ac4deaf4f4e02fd17360be0acd6d5aa834736b5c" upstream="refs/heads/lineage-23.2" remote="github" />
+  <project name="aosp-for-giulia/android_kernel_oneplus_sm8650-modules" path="kernel/oneplus/sm8650-modules" revision="ddaac3ea905c2bb9bea7452779d9f4653b78d4b6" upstream="refs/heads/lineage-23.2" remote="github" />
+  <project name="aosp-for-giulia/android_hardware_oplus" path="hardware/oplus" revision="ee5ae7ef068fc22b9167db8ffe1e6a36f8bc56da" upstream="refs/heads/16.2" remote="github" />
+  <project name="yaap/vendor_qcom_opensource_vibrator" path="vendor/qcom/opensource/vibrator" revision="756760e00085674cba662c6fe15a464ac1c53ddc" upstream="refs/heads/sixteen" remote="github" groups="qcom,pakala-vendor" />
+  <project name="aosp-for-giulia/proprietary_vendor_sony_dolby" path="vendor/sony/dolby" revision="8618a1c5973aa68df760f7c4e7048ca32a935de8" upstream="refs/heads/16" remote="github" />
+  <project name="aosp-for-giulia/android_packages_apps_LunarisDolby" path="packages/apps/LunarisDolby" revision="b74a95a50740b57d462880a096bf377b086737dc" upstream="refs/heads/16" remote="github" />
+  <project name="aosp-for-giulia/vendor_oneplus_ir" path="vendor/oneplus/ir" revision="198a430a6f1012ebdd3c2d756d89de58d63e5613" upstream="refs/heads/16" remote="github" />
+  <project name="kenway214/packages_apps_GameBar" path="packages/apps/GameBar" revision="2ced480d8f8bae504963f851fad84f1d8bb32561" upstream="refs/heads/lineage-23.2" remote="github" />
+  <project name="yaap/packages_apps_BypassCharge" path="packages/apps/BypassCharge" revision="be55ea6d2b7101cf21bd5abf0dda016b8f74cc64" upstream="refs/heads/sixteen" remote="github" />
+</manifest>

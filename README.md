@@ -75,7 +75,7 @@ See [Flux vendor integration](https://github.com/FluxAOSP/vendor_flux) for relea
 |---|---|
 | ROM base | Lunaris AOSP Android 16 QPR2 (`16.2`) |
 | Device | OnePlus 12 / waffle, Snapdragon 8 Gen 3 |
-| Kernel and vendor | Matching device-specific trees and firmware to be validated |
+| Kernel and vendor | Lunaris-specific waffle/common/kernel/vendor commits located; pending build and firmware validation |
 | System UI and launcher | Preserve upstream behavior, then apply Flux-specific identity |
 | Preinstalled apps | Reuse existing production-signed Flux apps |
 | Updates | Plan signed OTA infrastructure after a bootable baseline |
@@ -92,7 +92,7 @@ The ROM is intended to remain a maintainable derivative. Upstream projects are r
 | Organization, logo and documentation | Complete |
 | Initial Lunaris-compatible source manifest | XML and unique project paths validated |
 | Flux APK import preparation | 11 of 12 passed; Gallery requires native packaging adjustment |
-| Complete waffle device/common/kernel/vendor configuration | Pending |
+| Complete waffle device/common/kernel/vendor configuration | [14 source references pinned](docs/waffle-lunaris-source-review.md); camera/signing/patch review pending |
 | First bootable build | Pending |
 | Hardware, battery, cameras, audio, calls and encryption tests | Pending |
 | Signed install, upgrade, and OTA validation | Pending |
@@ -111,7 +111,7 @@ repo init -u https://github.com/FluxAOSP/android -b main --git-lfs
 repo sync -c -j4 --fail-fast
 ```
 
-The manifest is a generic source baseline, not a validated waffle build target. Before compiling the device ROM:
+The manifest is a generic source baseline, not a validated waffle build target. The maintainer's [Lunaris-specific waffle source candidate](docs/waffle-lunaris-source-review.md) is recorded separately with exact commits. Before compiling the device ROM:
 
 1. Review compatible device, common, kernel and vendor trees.
 2. Resolve and pin the actual synced project revisions.
